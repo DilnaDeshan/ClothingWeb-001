@@ -1,0 +1,80 @@
+{
+  "products": [
+    {
+      "id": "p0",
+      "name": "Your name",
+      "color": "White",
+      "text": "YOUR NAME",
+      "image": "",
+      "price": 2000,
+      "featured": true,
+      "category": "Everyday"
+    },
+    {
+      "id": "p1",
+      "name": "Team",
+      "color": "Cobalt",
+      "text": "TEAM 07",
+      "image": "",
+      "price": 2000,
+      "featured": true,
+      "category": "Teams"
+    },
+    {
+      "id": "p2",
+      "name": "Fun run",
+      "color": "Tomato",
+      "text": "FUN RUN",
+      "image": "",
+      "price": 2000,
+      "featured": true,
+      "category": "Events"
+    },
+    {
+      "id": "p3",
+      "name": "Crew",
+      "color": "Black",
+      "text": "CREW",
+      "image": "",
+      "price": 2000,
+      "featured": true,
+      "category": "Work"
+    },
+    {
+      "id": "p4",
+      "name": "Book club",
+      "color": "Forest",
+      "text": "BOOK CLUB",
+      "image": "",
+      "price": 2000,
+      "featured": true,
+      "category": "Everyday"
+    }
+  ],
+  "settings": {
+    "mode": "selected"
+  },
+  "stock": {
+    "White-S": 20,
+    "White-M": 20,
+    "White-L": 20,
+    "White-XL": 20,
+    "Black-S": 20,
+    "Black-M": 20,
+    "Black-L": 20,
+    "Black-XL": 20,
+    "Cobalt-S": 20,
+    "Cobalt-M": 20,
+    "Cobalt-L": 20,
+    "Cobalt-XL": 20,
+    "Forest-S": 20,
+    "Forest-M": 20,
+    "Forest-L": 20,
+    "Forest-XL": 20,
+    "Tomato-S": 20,
+    "Tomato-M": 20,
+    "Tomato-L": 20,
+    "Tomato-XL": 20
+  },
+  "orders": []
+}

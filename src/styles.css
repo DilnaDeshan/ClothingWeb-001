@@ -1,0 +1,65 @@
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 Helvetica,Arial,sans-serif;color:#151413;background:#fff}
+button,input,select{font:inherit;color:inherit}
+button,.primary{min-height:44px;min-width:44px;padding:0 16px;border:1px solid #c8c8c8;background:#fff;cursor:pointer}
+.primary{display:inline-flex;align-items:center;justify-content:center;background:#151413;color:#fff;border:0;text-decoration:none}
+button:disabled{opacity:.4;cursor:default}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding:12px 4vw;border-bottom:1px solid #e4e4e4}
+nav{display:flex;gap:20px;margin-right:auto}
+nav a{color:inherit;text-decoration:none;padding:10px 0}
+nav a.active{border-bottom:2px solid}
+main{max-width:1200px;margin:auto;padding:24px 4vw 64px;overflow:hidden}
+h1{font-size:clamp(30px,5vw,46px);font-weight:400;letter-spacing:-.02em}
+.showcase{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:32px;align-items:center}
+.stage{position:relative;height:clamp(300px,45vw,500px)}
+.ring-item{position:absolute;left:50%;top:50%;width:min(380px,58%);border:0;padding:0;background:none;transition:.9s cubic-bezier(.16,1,.3,1)}
+.shirt{width:100%;display:block;filter:drop-shadow(0 14px 12px #0002);user-select:none}
+.controls{display:flex;justify-content:center;gap:12px}
+.buy{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.buy h3,.buy p{margin:0}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills button{border-radius:30px}
+.pills [aria-pressed=true]{background:#151413;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:40px 24px;margin-top:32px}
+.more{display:block;margin:32px auto}
+.portal{border-top:1px solid #c8c8c8;padding-top:32px;text-align:center}
+input:not([type=checkbox]),select{display:block;width:100%;max-width:420px;min-height:44px;padding:8px;border:1px solid #c8c8c8}
+.bag{position:fixed;right:0;top:0;bottom:0;width:min(360px,100%);overflow:auto;background:#fff;border-left:1px solid #c8c8c8;padding:80px 20px 20px;z-index:200}
+header button{position:relative;z-index:201}
+@media(max-width:760px){.showcase{grid-template-columns:minmax(0,1fr)}header nav{order:3;width:100%}header>strong{margin-right:auto}nav{margin:0}}
+@media(prefers-reduced-motion:reduce){.ring-item{transition:none}}
+
+:root{--gut:max(4vw,(100vw - 1200px)/2)}
+html{scroll-behavior:smooth}
+main{max-width:none;padding:0 var(--gut);overflow-x:clip}
+.bleed{margin-inline:calc(-1 * var(--gut));padding-inline:var(--gut)}
+h1,h2,header strong,.tiles a{font-family:'Archivo Black',Impact,sans-serif;font-weight:400}
+h2{font-size:clamp(26px,4vw,40px);margin:72px 0 20px;line-height:1.1}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;background:#ffd84a;padding-block:56px}
+.hero h1{font-size:clamp(42px,7vw,88px);line-height:.95;margin:0;text-shadow:4px 4px 0 #fff}
+.outline{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid;color:inherit;text-decoration:none}
+.pile{display:flex}
+.pile .shirt{width:44%;margin-right:-6%;animation:bob 5s ease-in-out infinite;rotate:-9deg}
+.pile .shirt:nth-child(2){rotate:3deg;animation-delay:-1.6s;z-index:1}
+.pile .shirt:nth-child(3){rotate:11deg;animation-delay:-3.2s}
+@keyframes bob{50%{translate:0 -14px}}
+.marquee{overflow:hidden;white-space:nowrap;background:#2447c6;color:#fff;padding-block:12px;font-size:18px}
+.marquee div{display:inline-block;animation:slide 30s linear infinite}
+.marquee:hover div{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.swatch{background:color-mix(in srgb,var(--ink) 16%,#f2f2f2);padding:16px;margin-bottom:12px}
+.swatch .shirt{transition:.3s}
+.card:hover .shirt{transform:rotate(-4deg) scale(1.06)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(270px,78%);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:20px}
+.rail>*{scroll-snap-align:start}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tiles a{height:180px;display:flex;align-items:end;padding:16px;font-size:24px;text-decoration:none;border:1px solid #ddd;transition:.3s}
+.tiles a:hover{translate:0 -8px}
+.band{background:#d8432f;color:#fff;margin-top:72px;padding-block:8px 48px}
+.band li{font-size:18px;padding:4px 0}
+.signup form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.signup label{flex:1;max-width:420px}
+footer{display:flex;flex-wrap:wrap;gap:24px;background:#151413;color:#fff;padding-block:40px;margin-top:48px}
+footer a{color:inherit}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-block:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pile .shirt,.marquee div{animation:none}.shirt,.tiles a{transition:none}}
